@@ -1,0 +1,84 @@
+body {
+  background: linear-gradient(to bottom, #0D4C4A, #A3E4D7);
+  font-family: 'Roboto', sans-serif;
+  min-height: 100vh;
+}
+.navbar {
+  background-color: #0D4C4A;
+}
+.navbar-brand, .nav-link {
+  color: #FFFFFF !important;
+}
+.job-card {
+  background-color: #F8FAFA;
+  border: 1px solid #E2E8F0;
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 12px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.job-card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.job-title {
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #1A202C;
+  margin-bottom: 6px;
+}
+.job-company {
+  font-size: 1.1rem;
+  font-style: italic;
+  color: #4A5568;
+  margin-bottom: 8px;
+}
+.job-location, .job-type {
+  font-size: 1rem;
+  color: #4A5568;
+  margin-bottom: 8px;
+}
+.card-text {
+  font-size: 1rem;
+  color: #2D3748;
+  max-height: 48px;
+  overflow: hidden;
+}
+.btn-apply, .btn-primary {
+  background-color: #007BFF;
+  color: #FFFFFF;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-size: 0.9rem;
+}
+.btn-apply:hover, .btn-primary:hover {
+  background-color: #0056b3;
+}
+.btn-secondary {
+  background-color: #A3E4D7;
+  color: #1A202C;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+}
+.btn-secondary:hover {
+  background-color: #81CFC4;
+}
+.search-bar {
+  max-width: 500px;
+  margin: 0 auto 20px;
+}
+.filter-sidebar {
+  background-color: #F8FAFA;
+  padding: 15px;
+  border-radius: 8px;
+}
+@media (max-width: 768px) {
+  .filter-sidebar {
+    display: none;
+  }
+  .filter-sidebar.active {
+    display: block;
+  }
+}
